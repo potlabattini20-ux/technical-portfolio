@@ -28,6 +28,13 @@ Built and iterated on AI-assisted web applications with authentication, database
 
 Used SQL to analyse 10,000 synthetic payment attempts, investigate recurring failure patterns and explore retention. The project demonstrates how transaction-level data can support operational decisions.
 
+## Original source code samples
+
+- [Location distance calculation](samples/our-adventures/distance.js): coordinate validation, Haversine distance and readable distance labels.
+- [Search intent engine](samples/our-adventures/search-intent.mjs): deterministic category and product intent resolution, preserving named searches and preparing provider-specific search parameters.
+
+Both modules are selected extracts from the private Our Adventures repository, developed with AI assistance. They contain no application credentials or user records.
+
 ## Technical toolkit
 
 HTML · CSS · JavaScript · SQL · Supabase · Netlify · REST API integrations · Excel · Power BI (foundational)
@@ -41,4 +48,4 @@ HTML · CSS · JavaScript · SQL · Supabase · Netlify · REST API integrations
 
 ## Portfolio scope
 
-This repository currently contains project descriptions. Original private application source code, screenshots and credentials are not included. Any public code samples will be clearly identified as original extracts or newly prepared synthetic demonstrations, rather than presented as production code.
+This repository contains project descriptions and selected original source code extracts. Full private application source code, screenshots and credentials are not included. Any public code samples will be clearly identified as original extracts or newly prepared synthetic demonstrations, rather than presented as production code.
